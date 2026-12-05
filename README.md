@@ -141,7 +141,16 @@ It is meant to be both a personal record of what I studied and a **learning reso
   - ⚙️ **[AGENTOS-8](Agentic-AI/24i-8067/24i-8067/agentos8/)** — framework-free agentic system in pure Python: ReAct, Plan & Execute, Reflection repair, bounded Tree-of-Thought, JSONL tracing and a framework-comparison harness, hardened against prompt injection and flaky tools
 
 ### 📝 Thesis I
-Research proposal, literature review and problem formulation.
+📁 [`Thesis_1/`](Thesis_1/)
+
+**Robust Video Source Provenance: Distinguishing Synthetic vs. Organic Sensor Noise to Counter Anti-Forensic Injection Attacks**
+*Supervisor: Dr. Hassan Mujtaba · Co-Supervisor: Dr. Muhammad Ishtiaq*
+
+- **Problem:** PRNU-based video attribution checks whether a camera's sensor-noise fingerprint is present, but not whether that noise is genuine. Fingerprints can be removed, transferred from another camera, or injected into AI-generated video.
+- Thesis proposal, proposal defence presentation and the **Thesis I report**
+- Systematic literature review, gap analysis and research questions
+- Proposed hybrid **PRNU + Noiseprint + temporal noise consistency + Transformer** framework, with its mathematical formulation
+- Baseline reproductions of PRNU-Bench (Croitoru et al., 2025) and PRNU + Noiseprint (Cozzolino et al., 2020)
 
 ---
 
@@ -159,7 +168,16 @@ Research proposal, literature review and problem formulation.
 - Presentation: *Variational Autoencoders for Generative Modeling*
 
 ### 🎓 Thesis II
-Implementation, experiments, results and final thesis defence.
+📁 [`Thesis_2/`](Thesis_2/)
+
+Implementation and evaluation of the **Hybrid Video Provenance Framework (HVPF)**, plus the final thesis and presentation.
+
+- **Benchmark:** 46,799 video clips from 124 cameras and phones (VISION, Video-ACID, FloreView) and 12 AI video generators, in three classes: *organic*, *manipulated* and *synthetic*
+- **Method:** camera-calibrated PRNU, Noiseprint++, temporal sensor-noise consistency, residual/frequency statistics and a Vision Transformer, combined by reliability-aware stacking with a three-zone decision (accept / inconclusive / accuse)
+- **Results on unseen cameras:** macro F1 **0.842**, AUC **0.921** vs **0.552** for the classical PCE rule
+- Forged-fingerprint videos accepted: **95.8–98.5%** under the PCE rule vs **0.0–0.3%** under HVPF
+- Significantly outperforms EfficientNet-B4, CLIP, DINOv2, PDC-ViT, MISLnet and ReStraV baselines
+- Source camera identification: **94.9%** (Video-ACID) and **90.1%** (FloreView)
 
 ---
 
@@ -177,7 +195,9 @@ MS_Data_Science_Fast_Rss/
 ├── Deep_Learning/                                # Sem 2 — CNN, RNN, Transformers, GNN
 ├── Natural_Language_Processing_NLP/              # Sem 2 — NLP & speech
 ├── Agentic-AI/                                   # Sem 3 — Agents, RAG, MAS
+├── Thesis_1/                                     # Sem 3 — Proposal, SLR, methodology
 ├── Generative-AI/                                # Sem 4 — VAE, GAN, Diffusion, LLMs
+├── Thesis_2/                                     # Sem 4 — HVPF implementation & final thesis
 └── site/                                         # Reference tutorials (DCGAN)
 ```
 
